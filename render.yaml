@@ -1,0 +1,9 @@
+﻿services:
+  - type: web
+    name: ates-su-multiplayer-server
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
